@@ -1,3 +1,5 @@
+![My horrible selfie](https://github.com/Emilou7397/UX-Portfolio/blob/master/me.jpg?raw=true)
+
 # 300 Word Bio
 
 I am a 2019 Eastern Washington University graduate with a Bachelor of Design, a minor in computer science programming, and a certificate in user experience design. I will be graduating magna cum laude as an honors student in June.
