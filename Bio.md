@@ -1,6 +1,8 @@
 ![My horrible selfie](https://github.com/Emilou7397/UX-Portfolio/blob/master/me.jpg?raw=true)
 
-# 300 Word Bio
+# Emily Cone
+
+## 300 Word Bio
 
 I am a 2019 Eastern Washington University graduate with a Bachelor of Design, a minor in computer science programming, and a certificate in user experience design. I will be graduating magna cum laude as an honors student in June.
 
@@ -8,8 +10,8 @@ I was a computer science major for the first two years at EWU, with minors in 3D
 
 As a student, I have designed for a handful of professional clients. One of these clients had an existing design brief, and many did not. Some of them didn't even have a clue what problems they needed solved.
 
-# 150 Word Bio
+## 150 Word Bio
 
-# 75 Word Bio
+## 75 Word Bio
 
-# Elevator Pitch
+## Elevator Pitch
