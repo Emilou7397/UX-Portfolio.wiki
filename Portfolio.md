@@ -1,7 +1,8 @@
 ## Overview
 What is this, and why does it exist? Goals? Who are you? Bio content?
 
-## Definition (What will all of the projects contain? Problem definition? Case Study? Etc?)
+## Definition
+* What will all of the projects contain? Problem definition? Case Study? Etc?
 * Be consistent
 * Be clear
 * Have expectations
