@@ -2,7 +2,7 @@
 What is this, and why does it exist? Goals? Who are you? Bio content?
 
 ## Sheets
-* [Metadata](https://github.com/ewuweblab/ux-portfolio/blob/master/UX-Portfolio-1-Metadata.docx)
+* [Metadata](https://github.com/Emilou7397/UX-Portfolio/blob/master/UX-Portfolio-1-Metadata%20(1).docx)
 * [Project Summary](https://github.com/ewuweblab/ux-portfolio/blob/master/UX-Portfolio-1-Project-Summary.docx)
 * [Project Deliverables](https://github.com/ewuweblab/ux-portfolio/blob/master/UX-Portfolio-1-Deliverables.docx)
 
