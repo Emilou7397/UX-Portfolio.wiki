@@ -1,6 +1,11 @@
 ## Overview
 What is this, and why does it exist? Goals? Who are you? Bio content?
 
+## Sheets
+* [Metadata](https://github.com/ewuweblab/ux-portfolio/blob/master/UX-Portfolio-1-Metadata.docx)
+* [Project Summary](https://github.com/ewuweblab/ux-portfolio/blob/master/UX-Portfolio-1-Project-Summary.docx)
+* [Project Deliverables](https://github.com/ewuweblab/ux-portfolio/blob/master/UX-Portfolio-1-Deliverables.docx)
+
 ## Definition
 * What will all of the projects contain? Problem definition? Case Study? Etc?
 * Be consistent
