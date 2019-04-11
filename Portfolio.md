@@ -25,6 +25,10 @@ What is this, and why does it exist? Goals? Who are you? Bio content?
 * Type, color, imagery, etc.
 * Don't design by Google
 
+* Match identity to resume and business card styling
+** Coiny for title, Montserrat for everything else
+** ![Colors](https://coolors.co/export/png/ee3070-ffcf01-863f98-009cda-141414)
+
 ## Projects
 * EWU 2018 Midterm Election Voting Drive Campaign
 * Benson's Ethical Eats Packaging
