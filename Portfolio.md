@@ -22,7 +22,7 @@ What is this, and why does it exist? Goals? Who are you? Bio content?
 
 ## Design
 * Barlow for headings, Montserrat for everything else
-* Colors: ???
+* Colors: #E84855, #357DED, #06D6A0, #222222, #FFFFFF
 
 ## Projects
 * EWU 2018 Midterm Election Voting Drive Campaign
