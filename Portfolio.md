@@ -21,8 +21,8 @@ What is this, and why does it exist? Goals? Who are you? Bio content?
 * Research?
 
 ## Design
-* Summer of 1981 (personal typeface) for title, ??? (Montserrat?) for everything else
-  ![Colors](https://coolors.co/export/png/ee3070-ffcf01-863f98-009cda-141414)
+* Barlow for headings, Montserrat for everything else
+* Colors: ???
 
 ## Projects
 * EWU 2018 Midterm Election Voting Drive Campaign
