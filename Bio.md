@@ -26,4 +26,4 @@ I see web design as a creative outlet to produce much more than simple websites.
 
 ## Elevator Pitch
 
-I am a Bachelor of Design student, and I see web design as a creative outlet to produce much more than simple websites. Web design is my passion.
+I  am a Bachelor of Design student, and I see web design as a creative outlet. Web design is my passion.
