@@ -21,14 +21,14 @@ What is this, and why does it exist? Goals? Who are you? Bio content?
 * Research?
 
 ## Design
-* Barlow for headings, Montserrat for everything else
-* Colors: #E84855, #357DED, #06D6A0, #222222, #FFFFFF
-  ![Colors Image](https://coolors.co/export/png/222222-e84855-357ded-06d6a0-ffffff)
+* Rubik for headings, Open Sans for everything else
+* Colors: #EE3070, #FFCF01, #863F98, #009CDA, #141414
+  ![Colors Image](https://coolors.co/export/png/ee3070-ffcf01-863f98-009cda-141414)
 
 ## Projects
 * EWU 2018 Midterm Election Voting Drive Campaign
 * Benson's Ethical Eats Packaging
 * Busy Bees Game
-* EWU PUB and Cafe Redesign
 * Google Doodle
-* Social Security Office Wayfinding
+* Browser-based I Spy
+* EWU 2024
